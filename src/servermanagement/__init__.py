@@ -1,2 +1,6 @@
+"""ServerManagement 包。"""
+from .app import run
+
+
 def main() -> None:
-    print("Hello from servermanagement!")
+    run()
